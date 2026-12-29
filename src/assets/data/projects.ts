@@ -5,6 +5,7 @@ type ProjectLink = {
 
 type Project = {
   logo?: string,
+  logoDim?: string,
   name: string,
   description: string,
   links?: ProjectLink[]
@@ -12,12 +13,11 @@ type Project = {
 
 export const projects: Project[] = [
   {
-    logo: require('@/assets/images/projects/minisudoku-for-watch.png'),
-    name: 'MiniSudoku for Apple Watch',
-    description: 'Sudoku on the go, reimagined. A full sudoku experience on your wrist.',
+    logo: require('@/assets/images/projects/sudoku-for-all.png'),
+    name: 'Sudoku for all',
+    description: 'Play Sudoku on iPhone, iPad and Apple Watch. Solve puzzles on your own or play together with friends.',
     links: [
-      { label: 'App Store (only on Apple Watch)', href: 'https://apps.apple.com/us/app/minisudoku-for-watch/id6642665445' },
-      { label: 'Source code', href: 'https://github.com/kishannareshpal/sudoku' }
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6642665445' }
     ]
   },
   {
@@ -26,11 +26,13 @@ export const projects: Project[] = [
     description: 'A non-profit personal project supported by several students and teachers, with the aim of making it easier for Mozambican students to search for exams taken in previous years, whether from secondary education (with 10th and 12th Grade exams) or Higher education (entrance exams), to help them prepare for the exams that will take place in the coming years. This is the most downloaded and used Free Education app every year in Google Play Store Mozambique.',
     links: [
       { label: 'mozexames.com', href: 'https://mozexames.com' },
+      { label: 'App Store', href: 'https://apps.apple.com/app/id6757947220' },
       { label: 'Google Play Store', href: 'https://play.google.com/store/apps/details?id=com.kishan.exames' }
     ]
   },
   {
     logo: require('@/assets/images/projects/laser-chess.png'),
+    logoDim: require('@/assets/images/projects/laser-chess-dim.png'),
     name: 'Laser Chess',
     description: 'A chess-like board game with lasers!',
     links: [

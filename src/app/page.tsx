@@ -22,6 +22,7 @@ export default function HomePage() {
             <Cards.Item
               key={project.name}
               logoSrc={project.logo}
+              logoDimSrc={project.logoDim}
               name={project.name}
               description={project.description}
               links={project.links}

@@ -17,20 +17,30 @@ type ProjectCardLink = {
 
 type CardsItem = {
   logoSrc?: ImageProps['src'],
+  logoDimSrc?: ImageProps['src'],
   name: string;
   description: string;
   links?: ProjectCardLink[]
 }
 
 const CardsItem = ({
-  logoSrc, name, description, links
+  logoSrc, logoDimSrc, name, description, links
 }: CardsItem) => {
   return (
     <div className="bg-cards-background text-cards-foreground hover:bg-cards-background-hover ring-2 ring-cards-outline w-full md:w-[705px] p-8 rounded-3xl duration-200">
       {logoSrc ? (
         <Image
-          className="mb-3 bg-cards-image-background rounded-2xl"
+          className={`mb-3 bg-cards-image-background rounded-2xl ${logoDimSrc ? "p-2 [.dim_&]:hidden" : ""}`}
           src={logoSrc!}
+          width={72}
+          height={72}
+          alt={`Logo of the "${name}" project.`}
+        />
+      ) : null}
+      {logoDimSrc ? (
+        <Image
+          className="mb-3 hidden bg-cards-image-background rounded-2xl p-2 [.dim_&]:block"
+          src={logoDimSrc}
           width={72}
           height={72}
           alt={`Logo of the "${name}" project.`}

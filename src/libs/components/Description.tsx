@@ -28,14 +28,14 @@ export const Description = () => {
         <div className="text-[18px] md:text-[24px]">
           <p>
             <span className="before:content-['Hello👋'] hover:text-yellow-500 hover:font-black duration-200 relative cursor-none"></span>. I am a self-starter,
-            dedicated and highly motivated full-stack <span className="font-bold">Software Engineer</span> with
+            dedicated and highly motivated <span className="font-bold">Senior Software Consultant</span> with
             extensive technical background, adept at swiftly acquiring and leveraging new skills while building upon past
             experiences with efficiency and applying the industry{"'"}s best practices.
           </p>
 
           <p className="mt-4">
             {age()}-year-old, born on August 8th in the beautiful city of <TripAdvisorLink placeId="3652237" label="Inhambane, Mozambique" />, currently residing in <TripAdvisorLink placeId="186334" label="Leicester, United Kingdom" />.
-            Fluent in Portuguese, my native language, and English. I enjoy a variety of things in my free time but music is my main source of creativity and focus every day <span className="text-gray-400">(</span><ExternalLink href="https://open.spotify.com/playlist/5oFcuasvDJLsVe8cHWezCz" className="text-gray-400 hover:text-green-500 hover:underline">my spotify playlist</ExternalLink><span className="text-gray-400">)</span>.
+            Fluent in Portuguese, my native language, and English. I enjoy a variety of things in my free time but music is my main source of creativity and focus every day <span className="text-gray-400">(</span><ExternalLink href="https://music.apple.com/gb/playlist/this-is-me/pl.u-Ymb09o5CGZMGEv" className="text-gray-400 hover:text-green-500 hover:underline">my Apple Music playlist</ExternalLink><span className="text-gray-400">)</span>.
           </p>
         </div>
 
